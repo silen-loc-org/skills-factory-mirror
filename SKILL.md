@@ -5,7 +5,7 @@ description: Dex Horthy's 4-gate feature workflow — Product, Architecture, Pro
 
 # The Software Factory Playbook
 
-Dex Horthy's (HumanLayer) workflow: make every important decision **before** implementation code exists, where changing it costs a sentence instead of a rewrite. Work through four gates in order. Stop at each gate for explicit user approval. Never merge gates. Never write implementation code before the Gate 4 slice plan is approved.
+Workflow: make every important decision **before** implementation code exists, where changing it costs a sentence instead of a rewrite. Work through four gates in order. Stop at each gate for explicit user approval. Never merge gates. Never write implementation code before the Gate 4 slice plan is approved.
 
 ## When to run the gates
 
